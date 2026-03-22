@@ -1,0 +1,17 @@
+{
+  "name": "marketplace-pulse",
+  "version": "1.0.0",
+  "description": "Real-time marketplace analytics and pulse dashboard",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "test": "node --test tests/",
+    "lint": "npx eslint src/ --ext .js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  }
+}
